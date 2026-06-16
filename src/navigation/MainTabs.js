@@ -6,6 +6,7 @@ import ServicesScreen from '../screens/ServicesScreen';
 import AboutScreen from '../screens/AboutScreen';
 import ProfileScreen from '../screens/ProfileScreen';
 import { useTheme } from '../context/ThemeContext';
+import BrandLogo from '../components/BrandLogo';
 
 const Tab = createBottomTabNavigator();
 
@@ -15,7 +16,13 @@ export default function MainTabs() {
   return (
     <Tab.Navigator
       screenOptions={({ route }) => ({
-        headerShown: false,
+        headerShown: true,
+        headerStyle: {
+          backgroundColor: theme.background,
+          shadowColor: 'transparent',
+        },
+        headerTitle: () => <BrandLogo size="sm" />,
+        headerTintColor: theme.textPrimary,
         tabBarStyle: {
           backgroundColor: theme.card,
           borderTopColor: theme.border,

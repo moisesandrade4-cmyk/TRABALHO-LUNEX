@@ -4,6 +4,7 @@ import { useNavigation } from '@react-navigation/native';
 import { useTheme } from '../context/ThemeContext';
 import { SPACING } from '../constants/theme';
 import PrimaryButton from '../components/PrimaryButton';
+import BrandLogo from '../components/BrandLogo';
 
 export default function WelcomeScreen() {
   const navigation = useNavigation();
@@ -12,8 +13,7 @@ export default function WelcomeScreen() {
   return (
     <SafeAreaView style={[styles.container, { backgroundColor: theme.background }]}> 
       <View style={styles.brandBar}>
-        <View style={[styles.logoCircle, { backgroundColor: theme.accent }]} />
-        <Text style={[styles.brandName, { color: theme.textPrimary }]}>LUNEX</Text>
+        <BrandLogo style={styles.logoWrapper} />
       </View>
 
       <View style={styles.heroContainer}>

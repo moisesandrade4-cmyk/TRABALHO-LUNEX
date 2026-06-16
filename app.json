@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Fintech App",
+    "slug": "fintech-app",
+    "version": "1.0.0",
+    "platforms": ["ios", "android", "web"],
+    "sdkVersion": "49.0.0",
+    "orientation": "portrait",
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": ["**/*"]
+  }
+}
